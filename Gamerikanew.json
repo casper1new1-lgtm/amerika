@@ -48,6 +48,7 @@
     "user.ini",
     "staticmeshes/LineageEffectsStaticmeshes2.usx",
     "LineageEffect2.u",
+    "SysTextures/LineageEffectsTextures2.utx",
     "SysTextures/LineageEffectsTextures3.utx",
     "SysTextures/LineageEffectsTextures4.utx"
     
@@ -96,6 +97,10 @@
     {
       "name": "SysTextures/LineageEffectsTextures4.utx",
       "url": "https://github.com/casper1new1-lgtm/H5new/raw/refs/heads/main/LineageEffectsTextures4.utx"
+    },
+    {
+      "name": "SysTextures/LineageEffectsTextures2.utx",
+      "url": "https://github.com/casper1new1-lgtm/H5new/releases/download/new/LineageEffectsTextures2.utx"
     }
 
     
