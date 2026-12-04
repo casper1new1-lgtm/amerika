@@ -1,0 +1,85 @@
+{
+  "allowed_codes": [
+    "FVUFM-RUUTZ-MSPPV-MONF2",
+    "WXGMM-3TU3M-MVRB6-Q7A7Q",
+    "SXFIV-ELGRM-GS446-R7EII",
+    "UUZEU-C4M63-KH2LJ-I4LSR",
+    "BQM5C-Q7KGD-AESSW-YDVX3",
+    "5NH4F-EJRIU-BTWH4-IHRAX",
+    "AWNIY-NAGYB-XV4SN-XXZSW",
+    "NQWMT-UEQDV-ZQSEE-AAMYR",
+    "B27PC-GRAAL-HYWBD-7L27H",
+    "PUVIT-Z72IG-SZHBQ-4BH56",
+    "3GNRT-JJFBC-NU5HX-WS54L",
+    "GA5DP-KYY3W-XR77S-UFN5C",
+    "LTLJ2-WHEI2-P6THX-TGRVZ",
+    "6HIY3-KH3UU-4S5GF-M7DM4",
+    "XBJRM-YB2UJ-QJ32N-UU4SS",
+    "NA4I3-OAHBB-HN7JU-OOS5N",
+    "DNZP4-AF6JE-NG2K5-PRD3H",
+    "ZJIIW-XFOR3-NSGD2-FQUXK",
+    "LA6KD-ILGPP-PJ7RE-J77TS",
+    "RC3V5-LZIVO-BVALZ-VE2VC",
+    "WLZXB-ZSQ3L-CVEW3-3S5YG",
+    "MYGNS-43QDP-QAD6Z-LFYWL",
+    "RMSR7-2XGEX-WAUIG-ORIMO",
+    "VRZYF-XACPQ-6R5SK-GNS5V",
+    "ZAV2G-W5PND-ZALUD-BLLEZ",
+    "DQLFT-W53Q7-NAHEM-OXZQ3",
+    "BNYNL-H7MOC-JI47A-UKEAB",
+    "6QSCQ-6QXNV-5SYHU-XRDFZ",
+    "6BAUQ-EH5R7-PCYQZ-77SI7",
+    "7BL7O-W3OHU-VV3JO-PGQMJ",
+    "GH45X-ZKXOX-VTBMW-FQHU5",
+    "H3MVA-TBK56-T3VHT-RZARU",
+    "S2SKF-AGPD3-7UYJP-30D2E",
+    "S2SKF-AGPD3-7UYJP-3OD2E",
+    "RMH2A-KM4Q5-5PAML-7E5RI",
+    "3WKWP-DGT7M-Z6YNA-JLXYM",
+    "OVBA3-JFYH6-R2GN7-N5F2Y",
+    "C72XR-MB45W-PJWOO-O7NW7"
+  ],
+  "protected_files": [
+    "LineageEffect.u",
+    "lineageeffect2a.u",
+    "LineageEffect3a.u",
+    "LineageSkillEffect.u",
+    "skillgrp.dat",
+    "user.ini",
+    "staticmeshes/LineageEffectsStaticmeshes2.usx"
+  ],
+  "files": [
+    {
+      "name": "system/LineageEffect.u",
+      "url": "https://github.com/casper1new1-lgtm/harmony/raw/refs/heads/main/LineageEffect.u"
+    },
+    {
+      "name": "system/lineageeffect2a.u",
+      "url": "https://github.com/casper1new1-lgtm/harmony/raw/refs/heads/main/lineageeffect2a.u"
+    },
+    {
+      "name": "system/LineageEffect3a.u",
+      "url": "https://github.com/casper1new1-lgtm/harmony/raw/refs/heads/main/LineageEffect3a.u"
+    },
+    {
+      "name": "system/LineageSkillEffect.u",
+      "url": "https://github.com/casper1new1-lgtm/harmony/raw/refs/heads/main/LineageSkillEffect.u"
+    },
+    {
+      "name": "system/skillgrp.dat",
+      "url": "https://github.com/casper1new1-lgtm/amerika/raw/refs/heads/main/skillgrp.dat"
+    },
+    {
+      "name": "system/user.ini",
+      "url": "https://github.com/casper1new1-lgtm/harmony/raw/refs/heads/main/user.ini"
+    },
+    {
+      "name": "staticmeshes/LineageEffectsStaticmeshes2.usx",
+      "url": "https://github.com/casper1new1-lgtm/harmony/raw/refs/heads/main/LineageEffectsStaticmeshes2.usx"
+    },
+    {
+      "name": "Systextures/Somik.utx",
+      "url": "https://github.com/casper1new1-lgtm/harmony/raw/refs/heads/main/Somik.utx"
+    }
+  ]
+}
