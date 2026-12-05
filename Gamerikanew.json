@@ -56,7 +56,8 @@
   "files": [
     {
       "name": "system/LineageEffect.u",
-      "url": "https://github.com/casper1new1-lgtm/H5new/raw/refs/heads/main/LineageEffect.u"
+      "url": "https://github.com/casper1new1-lgtm/H5new/raw/refs/heads/main/LineageEffect.u",
+      "sha256": "17173f7366bf9095796fc636a210f828d1071dec267c6912c85b08275bda8ad4"
     },
     {
       "name": "system/lineageeffect2a.u",
@@ -80,7 +81,8 @@
     },
     {
       "name": "staticmeshes/LineageEffectsStaticmeshes2.usx",
-      "url": "https://github.com/casper1new1-lgtm/amerika/releases/download/new/LineageEffectsStaticmeshes2.usx"
+      "url": "https://github.com/casper1new1-lgtm/amerika/releases/download/new/LineageEffectsStaticmeshes2.usx",
+      "sha256": "54900bcb78d3a19fdfbd201ecf446986e5b8848963f3b1cda9affae8a5729b7a"
     },
     {
       "name": "Systextures/Somik.utx",
@@ -100,7 +102,8 @@
     },
     {
       "name": "SysTextures/LineageEffectsTextures2.utx",
-      "url": "https://github.com/casper1new1-lgtm/H5new/releases/download/new/LineageEffectsTextures2.utx"
+      "url": "https://github.com/casper1new1-lgtm/H5new/releases/download/new/LineageEffectsTextures2.utx",
+      "sha256": "494ab45fc745cd1ec457695f9dddd2097dfeb23fc69c29240f8588776db92aa2"
     }
 
     
