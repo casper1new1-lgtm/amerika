@@ -50,7 +50,8 @@
     "MY4R4-BO3AZ-ZBGGE-LSL7J",
     "T7YZ4-F4VBO-2Y53D-ILAPJ",
     "JR7OW-VNIPJ-RUXQB-TM3PG",
-    "PIN2S-HUA3B-43AB2-ND4ZL"
+    "PIN2S-HUA3B-43AB2-ND4ZL",
+    "AA2FG-7EOG3-NZFNY-YIHZL"
 
   ],
   "protected_files": [
@@ -74,7 +75,7 @@
       "sha256": "17173f7366bf9095796fc636a210f828d1071dec267c6912c85b08275bda8ad4"
     },
     {
-      "name": "system/lineageeffect2a.u",
+"      "name": "system/lineageeffect2a.u",
       "url": "https://github.com/casper1new1-lgtm/harmony/raw/refs/heads/main/lineageeffect2a.u"
     },
     {
